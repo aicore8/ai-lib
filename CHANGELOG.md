@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.8.0](https://github.com/aicore8/ai-lib/compare/v0.7.1...v0.8.0) (2026-11-28)
+
+
+### New Features
+
+* Lua onWeaponDamage, bucket change events and inventory.onCount ([32436fc](https://github.com/aicore8/ai-lib/commit/32436fcc7c283b9103e776e74efd9f12a7ad601d))
+* **lua:** inventory.save in the Lua mirror (source of ai-core's bridge copy) ([d346204](https://github.com/aicore8/ai-lib/commit/d346204c248c85da26d13702a34d6f0ec5f981d4))
+* **lua:** per-player rate limit on aiLib.addCommand (default 3 a second) ([90635fe](https://github.com/aicore8/ai-lib/commit/90635feace1e34fd134883d0508e4ccdc147bfc2))
+
+
+### Bug Fixes
+
+* **lib:** onWeaponDamage victim filters match every entity the hit is for, not only the first ([c446f38](https://github.com/aicore8/ai-lib/commit/c446f381b54ddb29ae9e9f9a0b2c376014bfff24))
+
 ## [0.7.1](https://github.com/aicore8/ai-lib/compare/v0.7.0...v0.7.1) (2026-11-18)
 
 
