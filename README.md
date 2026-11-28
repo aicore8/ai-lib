@@ -10,6 +10,15 @@ The [AI Core txAdmin recipe](https://github.com/aicore8/aicore-server) installs 
 
 Settings live in the in-game admin panel (`/aiadmin`), not in config files.
 
+## Editor support (Lua)
+
+Install [cfx-lua-ls](https://marketplace.visualstudio.com/items?itemName=tgiann.cfx-lua-ls) for VS Code or Cursor ([Open VSX](https://open-vsx.org/extension/tgiann/cfx-lua-ls) for VSCodium and Windsurf). With `shared_script '@ai-lib/init.lua'` in your manifest it knows `aiLib`:
+
+- `aiLib.` lists only the modules your file's side can load, with their parameters and docs; reading a module of the other side is reported before it fails in game.
+- `aiLib.cache.ped`, `playerId`, `serverId`, `vehicle` and `weapon` are suggested where a native call does the same work.
+- Handlers of `aiLib.onClientEvent` and `aiLib.onClientCallback` take the sender first; client values used unchecked in money, item or permission calls are flagged.
+- Callback names complete inside `aiLib.triggerServerCallback('` and jump to their handler, in Lua or TypeScript.
+
 ## Documentation
 
 [aicore8.com/docs](https://aicore8.com/docs)
