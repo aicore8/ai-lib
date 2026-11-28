@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/aicore8/ai-lib/compare/v0.8.0...v0.8.1) (2026-11-28)
+
+
+### Documentation
+
+* **readme:** editor support for Lua with cfx-lua-ls ([9e42bdf](https://github.com/aicore8/ai-lib/commit/9e42bdfecb54f6f416bf467f509d46649bf2fde6))
+
 ## [0.8.0](https://github.com/aicore8/ai-lib/compare/v0.7.1...v0.8.0) (2026-11-28)
 
 
