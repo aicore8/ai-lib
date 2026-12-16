@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.8.1](https://github.com/aicore8/ai-lib/compare/v0.8.0...v0.8.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **lib:** unrestricted Lua commands no longer pass false to IsPlayerAceAllowed ([c8d0bc8](https://github.com/aicore8/ai-lib/commit/c8d0bc8d0017f9edb4395f0535302a14b84b49b4))
+
+
+### Performance
+
+* **ui:** ship the variable Inter and Unbounded fonts, 11 font files instead of 64 ([a4c9c89](https://github.com/aicore8/ai-lib/commit/a4c9c8924c5c693fefb7d9ef3f2ad56b03de42d4))
+
+
+### Documentation
+
+* **readme:** editor support for Lua with cfx-lua-ls ([9e42bdf](https://github.com/aicore8/ai-lib/commit/9e42bdfecb54f6f416bf467f509d46649bf2fde6))
+
 ## [0.8.0](https://github.com/aicore8/ai-lib/compare/v0.7.1...v0.8.0) (2026-11-28)
 
 
