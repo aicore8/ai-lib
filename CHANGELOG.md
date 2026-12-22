@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.2](https://github.com/aicore8/ai-lib/compare/v0.8.1...v0.8.2) (2026-12-22)
+
+
+### Documentation
+
+* **rules:** match the rules and notes to the current code ([9c5c314](https://github.com/aicore8/ai-lib/commit/9c5c314cb45e85a38ca3cdb46b9694210da160dc))
+
 ## [0.8.1](https://github.com/aicore8/ai-lib/compare/v0.8.0...v0.8.1) (2026-12-16)
 
 
